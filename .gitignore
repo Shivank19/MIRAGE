@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw datasets and generated artifacts
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Large model artifacts
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.npy
+*.npz
+
+# Caches and logs
+.cache/
+logs/
+*.log
+
+# System
+.DS_Store
+Thumbs.db
